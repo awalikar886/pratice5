@@ -11,7 +11,7 @@ else:
     amount = 250.0
     print("No input given — using default values:")
 
-updated_balance = initial_balance + deposit_amount
+updated_balance = balance + amount
 
 print("\n--- Bank Account Balance ---")
 print("Script Name:", script_name)
